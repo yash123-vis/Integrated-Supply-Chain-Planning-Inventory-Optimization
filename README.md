@@ -118,10 +118,6 @@ When inventory position reaches the reorder point, the system can recommend repl
 | Allocation | How should constrained stock be distributed? | Fair-share allocation |
 | Planning review | Where should planners focus? | Shortage and excess-stock exceptions |
 
-## 🔄 From Data to Planning Decisions
-
-![Planning data pipeline](assets/data-to-decision.svg)
-
 ## 🏗️ System architecture
 
 The following flow represents the intended project architecture. It is a conceptual view of the analytical pipeline, not a claim that the project is integrated with an enterprise planning platform.
