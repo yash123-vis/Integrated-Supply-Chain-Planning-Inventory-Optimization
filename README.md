@@ -118,9 +118,9 @@ When inventory position reaches the reorder point, the system can recommend repl
 | Allocation | How should constrained stock be distributed? | Fair-share allocation |
 | Planning review | Where should planners focus? | Shortage and excess-stock exceptions |
 
-## 🔄 From data to planning decisions
+## 🔄 From Data to Planning Decisions
 
-<img src="assets/data-to-decision.svg" alt="Planning data pipeline from historical data to forecast, supply and inventory decisions" width="100%">
+![Planning data pipeline](assets/data-to-decision.svg)
 
 ## 🏗️ System architecture
 
@@ -419,22 +419,6 @@ The checked items describe functionality documented in the upstream starter repo
 - EOQ assumptions may not hold when there are minimum order quantities, quantity discounts, shelf-life constraints, or complex capacity limits.
 - Safety-stock recommendations depend on the assumptions used for demand and lead-time variability.
 - Human review is required before using recommendations in operational decisions.
-
-## 📚 Acknowledgements
-
-This project builds on the open-source work by **Jozeph Kierkegaard**:
-
-[jozeph2k/Supply-chain-forecasting](https://github.com/jozeph2k/Supply-chain-forecasting)
-
-The original repository provides the synthetic demand data, forecasting pipeline, inventory calculations, risk-pooling analysis, and allocation logic used as the starting point.
-
-If you fork or adapt the code, retain the original author's attribution and applicable licence. Clearly document your own modifications, experiments, and additions. Do not present inherited code as entirely original work.
-
-## 📄 License
-
-Review the upstream repository's `LICENSE` file and preserve its terms and copyright notices when redistributing modified code. Add a separate licence only when compatible with the upstream licence.
-
----
 
 <div align="center">
 
